@@ -1,0 +1,13 @@
+
+
+spring:
+  application:
+    name: spring-ai-agent-demo
+  ai:
+    openai:
+      api-key: ${DEEPSEEK_API_KEY}
+      base-url: https://api.deepseek.com
+      chat:
+          model: deepseek-chat
+server:
+  port: 10955
