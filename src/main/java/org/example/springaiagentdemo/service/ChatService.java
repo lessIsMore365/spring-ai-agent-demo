@@ -9,16 +9,16 @@ public class ChatService {
 
     private final ChatClient chatClient;
 
-    public ChatService(ChatClient.Builder builder) {
-        this.chatClient = builder.build();
+    public ChatService(ChatClient chatClient) {
+        this.chatClient = chatClient;
     }
 
     public String chat(String message) {
-
         return chatClient
-                .prompt(message)
+                .prompt()
+                .user(message)
                 .call()
                 .content();
-    }
 
+}
 }
